@@ -1,0 +1,8 @@
+{
+  "_comment": "Vercel CANNOT run TensorFlow inference — the 50MB function limit blocks the ~500MB TensorFlow package.",
+  "_recommendation": "Use Render.com (render.yaml in this repo) for full-stack deployment.",
+  "_vercel_use_case": "If you want to use Vercel: host only a static HTML frontend here and call a Render/Railway backend API from JavaScript.",
+  "version": 2,
+  "builds": [],
+  "routes": []
+}
